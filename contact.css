@@ -1,0 +1,41 @@
+
+/* CONTACT SECTION */
+.contact-section {
+    margin-top: 40px;
+    padding: 30px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+.social-buttons {
+    margin-top: 20px;
+}
+
+.social-buttons a {
+    display: inline-block;
+    background: #243b55;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.social-buttons a:hover {
+    background: #456789;
+}
